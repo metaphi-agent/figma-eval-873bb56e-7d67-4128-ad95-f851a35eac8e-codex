@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+transcript.jsonl
+
+# Large local artifacts
+figma_exports/
+ground_truth/raw/
+ground_truth/*.png
