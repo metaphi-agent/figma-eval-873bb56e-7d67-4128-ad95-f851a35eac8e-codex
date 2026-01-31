@@ -1,0 +1,13 @@
+{
+  "github_repo_url": "https://github.com/metaphi-agent/figma-eval-873bb56e-7d67-4128-ad95-f851a35eac8e-codex",
+  "updated_at": "2026-01-31T13:12:33.669495+00:00",
+  "deployed_url": "https://storage.googleapis.com/metaphi-agent/figma-eval/873bb56e-7d67-4128-ad95-f851a35eac8e/index.html",
+  "preview_url": "https://storage.googleapis.com/metaphi-agent/figma-eval/873bb56e-7d67-4128-ad95-f851a35eac8e/index.html",
+  "completed_steps": [
+    "Step 1: Extract from Figma",
+    "Step 2: Export Ground Truth",
+    "Step 5: Scaffold Project",
+    "Step 6: Generate Components",
+    "Step 7: Deploy & Push"
+  ]
+}
